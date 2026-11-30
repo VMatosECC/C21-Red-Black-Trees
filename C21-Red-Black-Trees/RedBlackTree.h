@@ -97,11 +97,10 @@ public:
 
 private:
     // --- Data ----------------------------------------------------------------
-    RBNode<T>* root = nullptr;
+    RBNode<T>* root  = nullptr;
     int        count = 0;
 
-    static constexpr int RED = 0;    // new nodes start RED (extra = 0)
-    static constexpr int BLACK = 1;
+    //Static constants RED and BLACK are declared in RBNode.h
 
     // --- Color helpers (nullptr counts as a black NIL leaf) ------------------
     static bool isRed(const RBNode<T>* n)   { return n != nullptr && n->extra == RED; }

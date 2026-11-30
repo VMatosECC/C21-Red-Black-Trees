@@ -7,11 +7,13 @@
 
 using namespace std;
 
+// -------------------------------------------------------------------------------------------------
 void experiment01() {
-
+	
 	cout << "=== Test: RedBlackTree insert ===\n";
 
-	// Ascending input: a plain BST would become a 10-node chain.
+	// Create a RedBlack Tree using the sequence 1 2 3 4 5 6 7 8 9 10
+	// Ascending input: For contrast, a plain BST would become a 10-node chain.
 	RedBlackTree<int> tree;
 	bool allValid = true;
 	for (int v = 1; v <= 10; ++v) {
@@ -25,7 +27,7 @@ void experiment01() {
 	cout << "\nInsert 5 again: " << (tree.insert(5) ? "added (WRONG)" : "rejected (correct)")
 		<< "   size: " << tree.size() << '\n';
 
-	// The test data used for the BST
+	// Create RedBlack Tree using the sequence 60, 55, 100, 45, 57, 67, 107, 101, 59 
 	RedBlackTree<int> t2;
 	for (int v : { 60, 55, 100, 45, 57, 67, 107, 101, 59 })
 		t2.insert(v);
